@@ -1,0 +1,10 @@
+{
+  "name": "fakeapistore-workspace",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix ./fakestore-app run dev",
+    "start": "npm --prefix ./fakestore-app start",
+    "build": "npm --prefix ./fakestore-app run build",
+    "test": "npm --prefix ./fakestore-app test"
+  }
+}
